@@ -7,23 +7,66 @@
   <meta name="description" content="自己紹介サイトです。" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- CSSファイルの適用 -->
-  
+  <link rel="stylesheet" href="./css/styles.css" />
 </head>
 
 <body>
   <div class="page-wrapper">
     <!-- ヘッダー -->
-
+    <header>
+      <img src="./img/logo.png" alt="ロゴ">
+      <ul>
+        <li><a href="page-link1">profile</a></li>
+        <li><a href="page-link2">article</a></li>
+      <ul>
+    </header>
     <main class="main-content">
       <!-- メインビジュアル -->
+      <img id="main" src="./img/main_visual.jpg">
 
       <!-- プロフィール セクション -->
-
-      <!-- 記事 セクション -->
-
+    　<div class="section">
+        <h2 id="page-link1">plofile</h2>
+          <div class="profile">
+            <img id="profile" src="./img/profile.png">
+            <div class="syoukai">
+              <h3>TARO RARETECH</h3>
+              <p>出身：東京都<br>趣味：アプリ開発、散歩（公園を中心に都内を歩き回っています）<br>技術：python,Django,JavaScript,React,AWS,GCP<br>主な仕事：マネジメント,バックエンド開発</p>
+            </div>
+          </div>
+      </div>
+          <!-- 記事 セクション -->
+      <div class="section">
+        <h2 id="page-link2">article</h2>
+          <div class="article-track">
+            <div>
+              <img class="article-img" src="./img/article.jpg" art="記事1">
+              <h3>記事のタイトル</h3>
+              <p>こんな記事を書きました。こんな記事を書きました。こんな記事を書きました。こんな記事を書きました。</p>
+            </div>
+            <div>
+              <img class="article-img" src="./img/article.jpg" art="記事2">
+              <h3>記事のタイトル</h3>
+              <p>こんな記事を書きました。こんな記事を書きました。こんな記事を書きました。こんな記事を書きました。</p> 
+            </div>
+            <div>
+              <img class="article-img" src="./img/article.jpg" art="記事3">
+              <h3>記事のタイトル</h3>
+              <p>こんな記事を書きました。こんな記事を書きました。こんな記事を書きました。こんな記事を書きました。</p> 
+            </div>
+            <div>
+              <img class="article-img" src="./img/article.jpg" art="記事4">
+              <h3>記事のタイトル</h3>
+              <p>こんな記事を書きました。こんな記事を書きました。こんな記事を書きました。こんな記事を書きました。</p> 
+            </div>
+          </div>
+      </div>
     </main>
 
     <!-- フッター -->
+    <footer>
+      <p>@2024 profile</p>
+    </footer>
 
   </div>
 </body>
